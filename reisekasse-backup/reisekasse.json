@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-11-28",
+ "stand": "2026-11-29",
  "settings": null,
  "expenses": [
   {
@@ -644,6 +644,126 @@
    "payer": 1,
    "split": "half",
    "id": "yb2s76ddipawit38tr5g"
+  },
+  {
+   "amount": 400,
+   "cat": "aktivitaet",
+   "catManual": true,
+   "createdAt": 1795828672194,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Gym",
+   "payer": 0,
+   "split": "half",
+   "id": "citkvp4uw3g3dmt759do"
+  },
+  {
+   "amount": 340,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795834944054,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Shake",
+   "payer": 1,
+   "split": "half",
+   "id": "g9du61hitjwwlb88cgop"
+  },
+  {
+   "amount": 440,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1795840398310,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Nationalpark",
+   "payer": 1,
+   "split": "half",
+   "id": "8kopw2fl4pe2mqstamxz"
+  },
+  {
+   "amount": 400,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795853239689,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Mittagessen",
+   "payer": 1,
+   "split": "half",
+   "id": "o8ik92f51quuoscqn1ko"
+  },
+  {
+   "amount": 600,
+   "cat": "sonst",
+   "catManual": true,
+   "createdAt": 1795861368871,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Friseur",
+   "payer": 1,
+   "split": "other",
+   "id": "i8rk0fhtq1zhuctxh918"
+  },
+  {
+   "amount": 340,
+   "cat": "einkauf",
+   "catManual": false,
+   "createdAt": 1795862062158,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Wäsche",
+   "payer": 0,
+   "split": "half",
+   "id": "gmhavach325t9095a5eg"
+  },
+  {
+   "amount": 700,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1795866438556,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Massage",
+   "payer": 1,
+   "split": "half",
+   "id": "lzn7qk5jpwu6xwg01880"
+  },
+  {
+   "amount": 520,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795871391864,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Abendessen",
+   "payer": 0,
+   "split": "half",
+   "id": "sp0v17wclr1cxe8tlp99"
+  },
+  {
+   "amount": 200,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1795880804194,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Harrys",
+   "payer": 1,
+   "split": "other",
+   "id": "zztuumqw0gwsvn1pi57b"
+  },
+  {
+   "amount": 720,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795880927520,
+   "cur": "L",
+   "date": "2026-11-28",
+   "note": "Abendessen",
+   "payer": 1,
+   "split": "half",
+   "id": "21htjzhlozk1866oyabk"
   }
  ]
 }
