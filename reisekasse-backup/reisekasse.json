@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-11-29",
+ "stand": "2026-11-30",
  "settings": null,
  "expenses": [
   {
@@ -764,6 +764,114 @@
    "payer": 1,
    "split": "half",
    "id": "21htjzhlozk1866oyabk"
+  },
+  {
+   "amount": 190,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795928336338,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Pre Phi Phi Drinks",
+   "payer": 1,
+   "split": "half",
+   "id": "o1zkoxjnzyqkahit01a8"
+  },
+  {
+   "amount": 80,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1795939059202,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Phi Phi Eintritt & Rucksackmann",
+   "payer": 1,
+   "split": "half",
+   "id": "z0kyyd8zgs95hqdimm62"
+  },
+  {
+   "amount": 500,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1795949066893,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Massage",
+   "payer": 1,
+   "split": "half",
+   "id": "51gbamkbx2804a32e4uc"
+  },
+  {
+   "amount": 110,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795955901543,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Chang",
+   "payer": 0,
+   "split": "other",
+   "id": "k4scbw8nke0y1bu92xwy"
+  },
+  {
+   "amount": 80,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795955911189,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Wasser",
+   "payer": 0,
+   "split": "half",
+   "id": "hxjsnnxrbi3377113sxg"
+  },
+  {
+   "amount": 1230,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1795962805343,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Itaker",
+   "payer": 0,
+   "split": "half",
+   "id": "gu9tayk73g7mjmyqa4t7"
+  },
+  {
+   "amount": 70,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1795962819907,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Espresso Itaker",
+   "payer": 0,
+   "split": "other",
+   "id": "ytywzedgwee8sdy8a06d"
+  },
+  {
+   "amount": 60,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1795966625633,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Wasser",
+   "payer": 1,
+   "split": "other",
+   "id": "k3426chu1lz4o2x2wtev"
+  },
+  {
+   "amount": 110,
+   "cat": "sonst",
+   "catManual": true,
+   "createdAt": 1795967937370,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Poncho Moncho",
+   "payer": 1,
+   "split": "half",
+   "id": "c143nvj4ud6b19pbjr1j"
   }
  ]
 }
