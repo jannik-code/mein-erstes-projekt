@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "settings": null,
  "expenses": [
   {
@@ -872,6 +872,138 @@
    "payer": 1,
    "split": "half",
    "id": "c143nvj4ud6b19pbjr1j"
+  },
+  {
+   "amount": 120,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796003841978,
+   "cur": "L",
+   "date": "2026-11-29",
+   "note": "Wasser und Kaffee und Bananas",
+   "payer": 0,
+   "split": "half",
+   "id": "eeb5ouvvxkr0qs70ircs"
+  },
+  {
+   "amount": 1300,
+   "cat": "aktivitaet",
+   "catManual": true,
+   "createdAt": 1796004576516,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Gym Koh Phi Phi",
+   "payer": 0,
+   "split": "half",
+   "id": "h8uf9fhoaoegfiob0kag"
+  },
+  {
+   "amount": 600,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796013312559,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Mango Tango",
+   "payer": 1,
+   "split": "other",
+   "id": "yu6xwpeobswcctq9dzqd"
+  },
+  {
+   "amount": 80,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796016359980,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Wasser",
+   "payer": 1,
+   "split": "half",
+   "id": "71k1m9a6o3rj262ueo1u"
+  },
+  {
+   "amount": 350,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1796031393539,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Massage",
+   "payer": 0,
+   "split": "other",
+   "id": "1eneunwb27swx5uzbphf"
+  },
+  {
+   "amount": 160,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796031404949,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Chang",
+   "payer": 0,
+   "split": "other",
+   "id": "r0brbk8nygyox4yul7x5"
+  },
+  {
+   "amount": 500,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796033661197,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Anzahlung Abi Boot",
+   "payer": 0,
+   "split": "half",
+   "id": "3j46yqkwutroatjnufq8"
+  },
+  {
+   "amount": 300,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796034819637,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Essen",
+   "payer": 0,
+   "split": "half",
+   "id": "dkhwibaqw1zl8kstc0og"
+  },
+  {
+   "amount": 40,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796042268577,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Wasser",
+   "payer": 1,
+   "split": "other",
+   "id": "yez1awctovdzonte7m9t"
+  },
+  {
+   "amount": 400,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796049504720,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "Piratenladen",
+   "payer": 1,
+   "split": "other",
+   "id": "680u4b1ppteedz1al801"
+  },
+  {
+   "amount": 100,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796050401509,
+   "cur": "L",
+   "date": "2026-11-30",
+   "note": "7 Eleven",
+   "payer": 1,
+   "split": "half",
+   "id": "omlllgs7y18r32nonkip"
   }
  ]
 }
