@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-01",
+ "stand": "2026-12-02",
  "settings": null,
  "expenses": [
   {
@@ -1004,6 +1004,54 @@
    "payer": 1,
    "split": "half",
    "id": "omlllgs7y18r32nonkip"
+  },
+  {
+   "amount": 100,
+   "cat": "aktivitaet",
+   "catManual": true,
+   "createdAt": 1796102882108,
+   "cur": "L",
+   "date": "2026-12-01",
+   "note": "Trinkgeld Bootsmann",
+   "payer": 0,
+   "split": "half",
+   "id": "9gkicrjn7vxgzsnmulfv"
+  },
+  {
+   "amount": 800,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796137867804,
+   "cur": "L",
+   "date": "2026-12-01",
+   "note": "Abendessen",
+   "payer": 0,
+   "split": "half",
+   "id": "sti44k2bmdb3owdnzuou"
+  },
+  {
+   "amount": 100,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796139689720,
+   "cur": "L",
+   "date": "2026-12-01",
+   "note": "Bier Boxbar",
+   "payer": 0,
+   "split": "other",
+   "id": "xol6tm2jcqnzll8m59m6"
+  },
+  {
+   "amount": 170,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796142151473,
+   "cur": "L",
+   "date": "2026-12-01",
+   "note": "7 Eleven",
+   "payer": 0,
+   "split": "other",
+   "id": "m24uzsdsyb4z81s1luj6"
   }
  ]
 }
