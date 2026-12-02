@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-02",
+ "stand": "2026-12-03",
  "settings": null,
  "expenses": [
   {
@@ -1052,6 +1052,90 @@
    "payer": 0,
    "split": "other",
    "id": "m24uzsdsyb4z81s1luj6"
+  },
+  {
+   "amount": 400,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796183977603,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "Mango Garden",
+   "payer": 1,
+   "split": "other",
+   "id": "x2npcbwebjru14g9sfzi"
+  },
+  {
+   "amount": 100,
+   "cat": "einkauf",
+   "catManual": true,
+   "createdAt": 1796189562630,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "7 Eleven",
+   "payer": 0,
+   "split": "other",
+   "id": "4uaonbm9y76uh7ey8b62"
+  },
+  {
+   "amount": 140,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1796209436757,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "Eintritt & Wasser Viewpoint",
+   "payer": 0,
+   "split": "half",
+   "id": "8wh7w9cg01oex4lv43rw"
+  },
+  {
+   "amount": 500,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796214404158,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "Rasta Burgie",
+   "payer": 0,
+   "split": "half",
+   "id": "a1fniwwptgemgmwkbvgk"
+  },
+  {
+   "amount": 1600,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796214854947,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "Speedboot Railay",
+   "payer": 0,
+   "split": "half",
+   "id": "8l14z91ycf4iaz29rupf"
+  },
+  {
+   "amount": 370,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796220797941,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "Khao Soi auf Ehre",
+   "payer": 1,
+   "split": "other",
+   "id": "1qjlinhpmjakt5vtgz60"
+  },
+  {
+   "amount": 350,
+   "cat": "aktivitaet",
+   "catManual": false,
+   "createdAt": 1796224632277,
+   "cur": "L",
+   "date": "2026-12-02",
+   "note": "Massage",
+   "payer": 1,
+   "split": "other",
+   "id": "q79unzlg8z4a2i4zl26v"
   }
  ]
 }
