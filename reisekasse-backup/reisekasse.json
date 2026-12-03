@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "settings": null,
  "expenses": [
   {
@@ -1136,6 +1136,102 @@
    "payer": 1,
    "split": "other",
    "id": "q79unzlg8z4a2i4zl26v"
+  },
+  {
+   "amount": 120,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796270573064,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Wasser & Vitaminzuig",
+   "payer": 0,
+   "split": "half",
+   "id": "no4649yc9yy42bmhyo4x"
+  },
+  {
+   "amount": 550,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796274968738,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Mittagessen",
+   "payer": 0,
+   "split": "half",
+   "id": "jyvqt7kizv3srfddjtya"
+  },
+  {
+   "amount": 50,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796295571284,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Rucksack Man",
+   "payer": 1,
+   "split": "half",
+   "id": "wczfd0lyciceec0onwir"
+  },
+  {
+   "amount": 360,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796300675798,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Jenga Bar",
+   "payer": 0,
+   "split": "half",
+   "id": "h6jwoxxvh6na71u30ri5"
+  },
+  {
+   "amount": 2400,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796302389859,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Railay - Koh Samui",
+   "payer": 1,
+   "split": "half",
+   "id": "8wdv5bje3sqhmgxrcy4y"
+  },
+  {
+   "amount": 50,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796306056849,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Wasser und Tee Ehrenbruder",
+   "payer": 1,
+   "split": "other",
+   "id": "m3b5hol4ggy0fdzij2l9"
+  },
+  {
+   "amount": 700,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796308692390,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Leckerer Laden Railay",
+   "payer": 1,
+   "split": "half",
+   "id": "gzg1b953wl4xh3k27j73"
+  },
+  {
+   "amount": 60,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796308911507,
+   "cur": "L",
+   "date": "2026-12-03",
+   "note": "Mini Mart",
+   "payer": 0,
+   "split": "half",
+   "id": "yxj6z5ypp7i44pgpjp9o"
   }
  ]
 }
