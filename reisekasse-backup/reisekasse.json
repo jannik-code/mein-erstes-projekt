@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-04",
+ "stand": "2026-12-05",
  "settings": null,
  "expenses": [
   {
@@ -1232,6 +1232,30 @@
    "payer": 0,
    "split": "half",
    "id": "yxj6z5ypp7i44pgpjp9o"
+  },
+  {
+   "amount": 300,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796362273028,
+   "cur": "L",
+   "date": "2026-12-04",
+   "note": "Transport samui",
+   "payer": 1,
+   "split": "half",
+   "id": "cykyncb1va2q5sqk563h"
+  },
+  {
+   "amount": 100,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796395913130,
+   "cur": "L",
+   "date": "2026-12-04",
+   "note": "Mini Mart",
+   "payer": 1,
+   "split": "other",
+   "id": "bdp3tvtddf1ayzuij8bh"
   }
  ]
 }
