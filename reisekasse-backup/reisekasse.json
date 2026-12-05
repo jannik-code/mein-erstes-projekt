@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-05",
+ "stand": "2026-12-06",
  "settings": null,
  "expenses": [
   {
@@ -1256,6 +1256,102 @@
    "payer": 1,
    "split": "other",
    "id": "bdp3tvtddf1ayzuij8bh"
+  },
+  {
+   "amount": 80,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796434134218,
+   "cur": "L",
+   "date": "2026-12-04",
+   "note": "Wasser Airport",
+   "payer": 0,
+   "split": "half",
+   "id": "zoc9e6yeh99bbwo3uf25"
+  },
+  {
+   "amount": 350,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796433884946,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "Grab",
+   "payer": 1,
+   "split": "half",
+   "id": "w06rfrp6pbfbdv6r0w25"
+  },
+  {
+   "amount": 500,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796448513407,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "Grab nach bkk",
+   "payer": 1,
+   "split": "half",
+   "id": "lmw90zj44uex5xmqtpio"
+  },
+  {
+   "amount": 250,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796453966489,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "7 Eleven",
+   "payer": 0,
+   "split": "half",
+   "id": "1kbkq238604x19uv30lg"
+  },
+  {
+   "amount": 240,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796464628059,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "Mittagssnack",
+   "payer": 0,
+   "split": "half",
+   "id": "kpmgo5nw8h6duj90uw5a"
+  },
+  {
+   "amount": 150,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796467077204,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "Früchte",
+   "payer": 1,
+   "split": "half",
+   "id": "fkx55yj9wh3q1vm19uup"
+  },
+  {
+   "amount": 400,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796476034665,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "Essen Grab",
+   "payer": 0,
+   "split": "other",
+   "id": "lq12n4htv2nlaue2igcz"
+  },
+  {
+   "amount": 60,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796476044758,
+   "cur": "L",
+   "date": "2026-12-05",
+   "note": "Wasser Mart",
+   "payer": 0,
+   "split": "half",
+   "id": "jj9526lsg4xlzy4udmn1"
   }
  ]
 }
