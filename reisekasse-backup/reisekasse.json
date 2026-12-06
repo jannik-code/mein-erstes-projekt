@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-06",
+ "stand": "2026-12-07",
  "settings": null,
  "expenses": [
   {
@@ -1352,6 +1352,30 @@
    "payer": 0,
    "split": "half",
    "id": "jj9526lsg4xlzy4udmn1"
+  },
+  {
+   "amount": 700,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796533644899,
+   "cur": "L",
+   "date": "2026-12-06",
+   "note": "Frühstück",
+   "payer": 0,
+   "split": "other",
+   "id": "f2fn7wauvczn7xw4pger"
+  },
+  {
+   "amount": 200,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796570946725,
+   "cur": "L",
+   "date": "2026-12-06",
+   "note": "Tuktuk",
+   "payer": 0,
+   "split": "half",
+   "id": "1rzq5z8cnhrpspi2fos8"
   }
  ]
 }
