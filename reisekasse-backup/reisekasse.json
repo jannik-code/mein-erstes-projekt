@@ -1,6 +1,6 @@
 {
  "artifact": "https://claude.ai/artifact/66AYdbAHJG4f9fHoyAtmoR",
- "stand": "2026-12-07",
+ "stand": "2026-12-08",
  "settings": null,
  "expenses": [
   {
@@ -1376,6 +1376,114 @@
    "payer": 0,
    "split": "half",
    "id": "1rzq5z8cnhrpspi2fos8"
+  },
+  {
+   "amount": 878,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796614558056,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Frühstück",
+   "payer": 1,
+   "split": "half",
+   "id": "akxkurx4o3tfnchs7ku0"
+  },
+  {
+   "amount": 840,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796632953918,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Vietnamese",
+   "payer": 0,
+   "split": "other",
+   "id": "ax7mvrb9a8c2xqq18u49"
+  },
+  {
+   "amount": 175,
+   "cat": "essen",
+   "catManual": true,
+   "createdAt": 1796634569575,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "7 Eleven",
+   "payer": 0,
+   "split": "half",
+   "id": "mck3s8z2a17jsaqsma1g"
+  },
+  {
+   "amount": 143,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796643007563,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Grab Chinatown",
+   "payer": 0,
+   "split": "half",
+   "id": "mvnbkhegg4ek2qgjqonl"
+  },
+  {
+   "amount": 320,
+   "cat": "sonst",
+   "catManual": false,
+   "createdAt": 1796646932839,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Chines",
+   "payer": 0,
+   "split": "other",
+   "id": "wkqt99rz1fw8olwvblbi"
+  },
+  {
+   "amount": 152,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796648815746,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Grab Khaosan",
+   "payer": 0,
+   "split": "half",
+   "id": "zoqz1bdcxxtzox9iqe98"
+  },
+  {
+   "amount": 220,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796652842377,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Chang",
+   "payer": 0,
+   "split": "other",
+   "id": "5jb0j69sh68rkxgq31py"
+  },
+  {
+   "amount": 50,
+   "cat": "essen",
+   "catManual": false,
+   "createdAt": 1796653194554,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Proteinshake",
+   "payer": 0,
+   "split": "other",
+   "id": "epphz3i9hu30bgq7po8q"
+  },
+  {
+   "amount": 130,
+   "cat": "transport",
+   "catManual": false,
+   "createdAt": 1796654973002,
+   "cur": "L",
+   "date": "2026-12-07",
+   "note": "Grab Hoim",
+   "payer": 0,
+   "split": "half",
+   "id": "g8b3sy3hznm10o6p931x"
   }
  ]
 }
